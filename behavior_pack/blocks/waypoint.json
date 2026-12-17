@@ -1,0 +1,36 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "kyonshi_wp:waypoint",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "kyonshi_wp:waypoint_behavior":{},
+      "minecraft:geometry": "geometry.kyonshi_wp.waypoint",
+      "minecraft:collision_box": {
+        "origin": [-8, 0, -8],
+        "size": [16, 8, 16]
+      },
+      "minecraft:selection_box": {
+        "origin": [-8, 0, -8],
+        "size": [16, 8, 16]
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "lodestone_side",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "lodestone_top",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      }
+    }
+  }
+}

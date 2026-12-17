@@ -1,0 +1,21 @@
+{
+  "name": "kyonshis-waypoints",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --watch --launch",
+    "watch": "node build.mjs --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@minecraft/server": "^2.12.0",
+    "@minecraft/server-ui": "^2.4.0",
+    "@minecraft/vanilla-data": "^1.26.70",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}

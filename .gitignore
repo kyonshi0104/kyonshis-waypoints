@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build outputs (esbuild が src/ から自動生成する JS)
+behavior_pack/scripts/
+
+# Packaged add-on archives
+*.mcpack
+*.mcaddon
+*.mcworld
+dist/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

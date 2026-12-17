@@ -1,0 +1,33 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Kyonshi's Waypoints",
+    "description": "Kyonshi's Waypoints",
+    "uuid": "efef5a6d-28fc-4885-9ab2-3d0aaf3eade3",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 120]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "9167e296-cbb8-41cf-a2df-0bf87b202a4e",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version":"2.4.0"
+    },
+    {
+      "uuid": "a6a40cf6-3ced-4efb-bc83-fa153621cfe2",
+      "version": [1, 0, 0]
+    }
+  ]
+}
