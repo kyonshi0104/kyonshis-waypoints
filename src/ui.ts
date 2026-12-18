@@ -1,12 +1,24 @@
+import {
+  CustomForm,
+  ObservableString,
+  DataDrivenScreenClosedReason,
+} from "@minecraft/server-ui";
+
 import { Player } from "@minecraft/server";
-import { ActionFormData } from "@minecraft/server-ui";
 
-export async function openWaypointMenu(player: Player): Promise<void> {
-  const form = new ActionFormData()
-    .title("Waypoints")
-    .button("登録")
-    .button("移動");
+export async function showWaypointRegisterForm(player: Player, saveHandler: (name: string) => void): Promise<void> {
+  const waypointName = new ObservableString("", { clientWritable: true });
 
-  const res = await form.show(player);
-  if (res.canceled) return;
+  const form = new CustomForm(player, "Waypoint Registration")
+    .textField("Enter waypoint name", waypointName)
+    .spacer().spacer()
+    .button("Register Waypoint", () => {
+      saveHandler(waypointName.getData());
+      form.close();
+    });
+
+  const res = await form.show();
+  if (res === DataDrivenScreenClosedReason.ClientClosed) {
+    player.sendMessage("Waypoint registration canceled.");
+  }
 }

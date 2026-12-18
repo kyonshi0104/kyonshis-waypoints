@@ -7,6 +7,17 @@ export function makeWaypointId(dimensionId: string, x: number, y: number, z: num
   return `${dimensionId}:${x},${y},${z}`;
 }
 
+export function saveWaypoint(waypoint: Waypoint): void {
+  const waypoints = getWaypoints();
+  const index = waypoints.findIndex((wp) => wp.id === waypoint.id);
+  if (index !== -1) {
+    waypoints[index] = waypoint;
+  } else {
+    waypoints.push(waypoint);
+  }
+  saveWaypoints(waypoints);
+}
+
 export function getWaypoints(): Waypoint[] {
   const raw = world.getDynamicProperty(STORAGE_KEY);
   if (typeof raw !== "string") return [];
