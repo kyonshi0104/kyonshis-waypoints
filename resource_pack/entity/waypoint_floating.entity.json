@@ -1,0 +1,28 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "kyonshi_wp:waypoint_floating",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/blocks/waypoint"
+      },
+      "geometry": {
+        "default": "geometry.kyonshi_wp.waypoint_floating"
+      },
+      "animations": {
+        "idle": "animation.kyonshi_wp.waypoint_floating.idle"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ]
+    }
+  }
+}

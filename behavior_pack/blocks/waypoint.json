@@ -10,23 +10,19 @@
     "components": {
       "kyonshi_wp:waypoint_behavior":{},
       "minecraft:geometry": "geometry.kyonshi_wp.waypoint",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "kyonshi_wp_waypoint",
+          "render_method": "alpha_test"
+        }
+      },
       "minecraft:collision_box": {
         "origin": [-8, 0, -8],
-        "size": [16, 8, 16]
+        "size": [16, 3, 16]
       },
       "minecraft:selection_box": {
         "origin": [-8, 0, -8],
-        "size": [16, 8, 16]
-      },
-      "minecraft:material_instances": {
-        "*": {
-          "texture": "lodestone_side",
-          "render_method": "opaque"
-        },
-        "up": {
-          "texture": "lodestone_top",
-          "render_method": "opaque"
-        }
+        "size": [16, 14, 16]
       },
       "minecraft:movable": {
         "movement_type": "immovable"
