@@ -13,16 +13,20 @@
       "minecraft:material_instances": {
         "*": {
           "texture": "kyonshi_wp_waypoint",
-          "render_method": "alpha_test"
+          "render_method": "alpha_test",
+          "face_dimming": false,
+          "ambient_occlusion": false
         }
       },
+      "minecraft:light_emission": 10,
+      "minecraft:light_dampening": 0,
       "minecraft:collision_box": {
         "origin": [-8, 0, -8],
         "size": [16, 3, 16]
       },
       "minecraft:selection_box": {
         "origin": [-8, 0, -8],
-        "size": [16, 14, 16]
+        "size": [16, 16, 16]
       },
       "minecraft:movable": {
         "movement_type": "immovable"

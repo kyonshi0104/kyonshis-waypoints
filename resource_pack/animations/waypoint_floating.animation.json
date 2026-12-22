@@ -4,22 +4,13 @@
     "animation.kyonshi_wp.waypoint_floating.idle": {
       "loop": true,
       "bones": {
-        "floating_dimensions": {
-          "rotation": [0, "q.anim_time * 30", 0],
-          "position": [0, "Math.sin(q.anim_time * 90) * 1.2", 0]
-        },
-        "dimension_overworld": {
-          "rotation": [0, "q.anim_time * 45", 0]
-        },
-        "dimension_nether": {
-          "rotation": [0, "q.anim_time * -70", 0]
-        },
-        "dimension_end": {
-          "rotation": [0, "q.anim_time * 50", 0]
+        "ender_pearl_core": {
+          "rotation": [0, "q.anim_time * 35", 0],
+          "position": [0, "Math.sin(q.anim_time * 90) * 1.0", 0]
         },
         "energy_particles": {
-          "rotation": [0, "q.anim_time * -60", 0],
-          "position": [0, "Math.sin(q.anim_time * 150) * 0.8", 0]
+          "rotation": [0, "q.anim_time * -55", 0],
+          "position": [0, "Math.sin(q.anim_time * 150) * 0.7", 0]
         }
       }
     }
