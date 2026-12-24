@@ -2,7 +2,7 @@
   "format_version": 2,
   "header": {
     "name": "Kyonshi's Waypoints",
-    "description": "Kyonshi's Waypoints RP",
+    "description": "Resources for Kyonshi's Waypoints.",
     "uuid": "a6a40cf6-3ced-4efb-bc83-fa153621cfe2",
     "version": [1, 0, 0],
     "min_engine_version": [1, 21, 120]

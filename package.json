@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "build": "node build.mjs",
+    "build:ci": "node build.mjs --no-deploy",
     "dev": "node build.mjs --watch --launch",
     "watch": "node build.mjs --watch",
     "typecheck": "tsc --noEmit"

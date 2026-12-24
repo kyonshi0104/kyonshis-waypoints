@@ -4,20 +4,27 @@ import fs from "node:fs";
 import path from "node:path";
 
 const packName = "kyonshis_waypoints";
-const comMojangDir = path.join(
-  process.env.APPDATA,
-  "Minecraft Bedrock",
-  "users",
-  "shared",
-  "games",
-  "com.mojang"
-);
-
-const bpDestDir = path.join(comMojangDir, "development_behavior_packs", packName);
-const rpDestDir = path.join(comMojangDir, "development_resource_packs", packName);
-
+const noDeploy = process.argv.includes("--no-deploy");
 const shouldLaunch = process.argv.includes("--launch");
 let launched = false;
+
+const comMojangDir = process.env.APPDATA
+  ? path.join(
+      process.env.APPDATA,
+      "Minecraft Bedrock",
+      "users",
+      "shared",
+      "games",
+      "com.mojang"
+    )
+  : undefined;
+
+const bpDestDir = comMojangDir
+  ? path.join(comMojangDir, "development_behavior_packs", packName)
+  : undefined;
+const rpDestDir = comMojangDir
+  ? path.join(comMojangDir, "development_resource_packs", packName)
+  : undefined;
 
 function launchMinecraft() {
   spawn("cmd", ["/c", "start", "", "minecraft://"], {
@@ -30,7 +37,7 @@ const deployPlugin = {
   name: "deploy-to-minecraft",
   setup(build) {
     build.onEnd((result) => {
-      if (result.errors.length > 0) return;
+      if (result.errors.length > 0 || noDeploy || !bpDestDir || !rpDestDir) return;
 
       fs.rmSync(bpDestDir, { recursive: true, force: true });
       fs.cpSync("behavior_pack", bpDestDir, { recursive: true });
