@@ -1,0 +1,35 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.kyonshi_wp.waypoint_upper",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 2,
+				"visible_bounds_offset": [0, 0.5, 0]
+			},
+			"bones": [
+				{
+					"name": "empty",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-0.001, 0, -0.001],
+							"size": [0.002, 0.002, 0.002],
+							"uv": {
+								"north": { "uv": [63, 63], "uv_size": [1, 1], "material_instance": "main" },
+								"east":  { "uv": [63, 63], "uv_size": [1, 1], "material_instance": "main" },
+								"south": { "uv": [63, 63], "uv_size": [1, 1], "material_instance": "main" },
+								"west":  { "uv": [63, 63], "uv_size": [1, 1], "material_instance": "main" },
+								"up":    { "uv": [63, 63], "uv_size": [-1, -1], "material_instance": "main" },
+								"down":  { "uv": [63, 63], "uv_size": [-1, -1], "material_instance": "main" }
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

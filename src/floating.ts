@@ -1,6 +1,5 @@
 import { world } from "@minecraft/server";
-
-const FLOATING_ENTITY_ID = "kyonshi_wp:waypoint_floating";
+import { FLOATING_ENTITY_ID } from "./constants";
 
 export function ensureFloatingEntity(dimensionId: string, x: number, y: number, z: number): void {
   const dimension = world.getDimension(dimensionId);

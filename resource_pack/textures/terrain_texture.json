@@ -4,6 +4,9 @@
   "texture_data": {
     "kyonshi_wp_waypoint": {
       "textures": "textures/blocks/waypoint"
+    },
+    "kyonshi_wp_waypoint_break": {
+      "textures": "textures/blocks/waypoint_break"
     }
   }
 }

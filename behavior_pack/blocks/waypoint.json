@@ -5,6 +5,9 @@
       "identifier": "kyonshi_wp:waypoint",
       "menu_category": {
         "category": "items"
+      },
+      "states": {
+        "kyonshi_wp:part": ["lower", "upper"]
       }
     },
     "components": {
@@ -16,6 +19,16 @@
           "render_method": "alpha_test",
           "face_dimming": false,
           "ambient_occlusion": false
+        },
+        "main": {
+          "texture": "kyonshi_wp_waypoint",
+          "render_method": "alpha_test",
+          "face_dimming": false,
+          "ambient_occlusion": false
+        },
+        "down": {
+          "texture": "kyonshi_wp_waypoint_break",
+          "render_method": "alpha_test"
         }
       },
       "minecraft:light_emission": 10,
@@ -35,6 +48,22 @@
       "minecraft:destructible_by_mining": {
         "seconds_to_destroy": 1.5
       }
-    }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('kyonshi_wp:part') == 'upper'",
+        "components": {
+          "minecraft:geometry": "geometry.kyonshi_wp.waypoint_upper",
+          "minecraft:collision_box": {
+            "origin": [-8, 13, -8],
+            "size": [16, 3, 16]
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -8],
+            "size": [16, 16, 16]
+          }
+        }
+      }
+    ]
   }
 }

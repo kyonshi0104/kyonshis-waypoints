@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "kyonshi_wp:teleport_core"
+    },
+    "tags": ["crafting_table"],
+    "ingredients": [
+      { "item": "minecraft:ender_eye" },
+      { "item": "minecraft:stone" },
+      { "item": "minecraft:netherrack" },
+      { "item": "minecraft:end_stone" }
+    ],
+    "unlock": [
+      { "item": "minecraft:end_stone" }
+    ],
+    "result": {
+      "item": "kyonshi_wp:teleport_core",
+      "count": 1
+    }
+  }
+}

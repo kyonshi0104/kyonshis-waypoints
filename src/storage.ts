@@ -1,7 +1,6 @@
-import { world, Block } from "@minecraft/server";
+import { Block, world } from "@minecraft/server";
+import { STORAGE_KEY } from "./constants";
 import { Waypoint } from "./types";
-
-const STORAGE_KEY = "kyonshi_wp:waypoints";
 
 export function makeWaypointId(dimensionId: string, x: number, y: number, z: number): string {
   return `${dimensionId}:${x},${y},${z}`;
@@ -10,10 +9,6 @@ export function makeWaypointId(dimensionId: string, x: number, y: number, z: num
 export function findWaypointByBlock(block: Block): Waypoint | undefined {
   const targetId = makeWaypointId(block.dimension.id, block.x, block.y, block.z);
   return getWaypoints().find((wp) => wp.id === targetId);
-}
-
-export function checkWaypointExistence(block: Block): boolean {
-  return findWaypointByBlock(block) !== undefined;
 }
 
 export function saveWaypoint(waypoint: Waypoint): void {

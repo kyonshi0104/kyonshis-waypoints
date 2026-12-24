@@ -1,1 +1,38 @@
 tile.kyonshi_wp:waypoint.name=ワープ装置
+item.kyonshi_wp:teleport_core=テレポートコア
+
+kyonshi_wp.dim.overworld=Overworld
+kyonshi_wp.dim.nether=Nether
+kyonshi_wp.dim.the_end=The End
+
+kyonshi_wp.item.ender_pearl=エンダーパール
+kyonshi_wp.item.ender_eye=エンダーアイ
+kyonshi_wp.item.dirt=土
+kyonshi_wp.item.netherrack=ネザーラック
+kyonshi_wp.item.end_stone=エンドストーン
+
+kyonshi_wp.ui.register.title=ウェイポイント登録
+kyonshi_wp.ui.register.name_label=ウェイポイント名を入力
+kyonshi_wp.ui.register.submit=登録
+
+kyonshi_wp.ui.list.title=テレポート
+kyonshi_wp.ui.list.select_dim=ディメンションを選択
+kyonshi_wp.ui.list.empty=このディメンションには他のウェイポイントがありません。
+
+kyonshi_wp.ui.view.dimension=Dimension: %1
+kyonshi_wp.ui.view.dimension_cross=Dimension: %1 §d(Cross-Dimension)
+kyonshi_wp.ui.view.coordinates=座標: %1, %2, %3
+kyonshi_wp.ui.view.distance=距離: %1 ブロック
+kyonshi_wp.ui.view.cost_header=必要素材:
+kyonshi_wp.ui.view.cost_free=コスト: §a無料 (クリエイティブ)
+kyonshi_wp.ui.view.cost_free_short=コスト: §a無料 (近距離)
+kyonshi_wp.ui.view.cost_item_ok=  §a✔ %1 x%2 §r(所持: %3)
+kyonshi_wp.ui.view.cost_item_lack=  §c✖ %1 x%2 §r(所持: %3)
+kyonshi_wp.ui.view.back=戻る
+kyonshi_wp.ui.view.teleport=Teleport
+kyonshi_wp.ui.view.tooltip_ok=%1 へテレポート
+kyonshi_wp.ui.view.tooltip_lack=必要素材が不足しています
+
+kyonshi_wp.msg.not_enough=§cテレポートに必要な素材が不足しています。
+kyonshi_wp.actionbar.unregistered=§7[未登録のワープ装置]
+kyonshi_wp.actionbar.registered=§d%1

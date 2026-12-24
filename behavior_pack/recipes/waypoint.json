@@ -1,0 +1,26 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "kyonshi_wp:waypoint"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "oso",
+      "sCs",
+      "oso"
+    ],
+    "key": {
+      "o": { "item": "minecraft:crying_obsidian" },
+      "s": { "item": "minecraft:end_stone" },
+      "C": { "item": "kyonshi_wp:teleport_core" }
+    },
+    "unlock": [
+      { "item": "kyonshi_wp:teleport_core" }
+    ],
+    "result": {
+      "item": "kyonshi_wp:waypoint",
+      "count": 1
+    }
+  }
+}

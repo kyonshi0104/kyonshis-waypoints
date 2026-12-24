@@ -1,1 +1,38 @@
-tile.kyonshi_wp:waypoint.name=Warp device
+tile.kyonshi_wp:waypoint.name=Warp Device
+item.kyonshi_wp:teleport_core=Teleport Core
+
+kyonshi_wp.dim.overworld=Overworld
+kyonshi_wp.dim.nether=Nether
+kyonshi_wp.dim.the_end=The End
+
+kyonshi_wp.item.ender_pearl=Ender Pearl
+kyonshi_wp.item.ender_eye=Eye of Ender
+kyonshi_wp.item.dirt=Dirt
+kyonshi_wp.item.netherrack=Netherrack
+kyonshi_wp.item.end_stone=End Stone
+
+kyonshi_wp.ui.register.title=Waypoint Registration
+kyonshi_wp.ui.register.name_label=Enter waypoint name
+kyonshi_wp.ui.register.submit=Register Waypoint
+
+kyonshi_wp.ui.list.title=Teleport
+kyonshi_wp.ui.list.select_dim=Select dimension
+kyonshi_wp.ui.list.empty=No other waypoints in this dimension.
+
+kyonshi_wp.ui.view.dimension=Dimension: %1
+kyonshi_wp.ui.view.dimension_cross=Dimension: %1 §d(Cross-Dimension)
+kyonshi_wp.ui.view.coordinates=Coordinates: %1, %2, %3
+kyonshi_wp.ui.view.distance=Distance: %1 blocks
+kyonshi_wp.ui.view.cost_header=Required Items:
+kyonshi_wp.ui.view.cost_free=Cost: §aFree (Creative)
+kyonshi_wp.ui.view.cost_free_short=Cost: §aFree (Short Distance)
+kyonshi_wp.ui.view.cost_item_ok=  §a✔ %1 x%2 §r(Owned: %3)
+kyonshi_wp.ui.view.cost_item_lack=  §c✖ %1 x%2 §r(Owned: %3)
+kyonshi_wp.ui.view.back=Back
+kyonshi_wp.ui.view.teleport=Teleport
+kyonshi_wp.ui.view.tooltip_ok=Teleport to %1
+kyonshi_wp.ui.view.tooltip_lack=Missing required items
+
+kyonshi_wp.msg.not_enough=§cMissing required items for teleport.
+kyonshi_wp.actionbar.unregistered=§7[Unregistered Waypoint]
+kyonshi_wp.actionbar.registered=§d%1

@@ -3,7 +3,7 @@ import { spawn } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 
-const packName = "my_first_ts_addon";
+const packName = "kyonshis_waypoints";
 const comMojangDir = path.join(
   process.env.APPDATA,
   "Minecraft Bedrock",

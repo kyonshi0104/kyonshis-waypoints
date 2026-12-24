@@ -1,0 +1,16 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:item": {
+    "description": {
+      "identifier": "kyonshi_wp:teleport_core",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:max_stack_size": 16,
+      "minecraft:icon": "kyonshi_wp_teleport_core",
+      "minecraft:glint": true
+    }
+  }
+}
