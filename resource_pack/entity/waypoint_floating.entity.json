@@ -4,10 +4,10 @@
     "description": {
       "identifier": "kyonshi_wp:waypoint_floating",
       "materials": {
-        "default": "entity_alphatest"
+        "default": "entity_emissive"
       },
       "textures": {
-        "default": "textures/blocks/waypoint"
+        "default": "textures/entity/waypoint"
       },
       "geometry": {
         "default": "geometry.kyonshi_wp.waypoint_floating"

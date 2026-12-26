@@ -1,0 +1,7 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "waypoint",
+    "metalness_emissive_roughness": [100, 1, 100]
+  }
+}

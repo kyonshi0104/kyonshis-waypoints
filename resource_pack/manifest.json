@@ -14,5 +14,8 @@
       "uuid": "3de3dce3-55cc-4ea6-b605-b5339f931225",
       "version": [1, 0, 0]
     }
+  ],
+  "capabilities": [
+    "pbr"
   ]
 }
