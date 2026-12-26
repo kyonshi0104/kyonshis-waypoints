@@ -4,7 +4,7 @@
     "name": "Kyonshi's Waypoints",
     "description": "Resources for Kyonshi's Waypoints.",
     "uuid": "a6a40cf6-3ced-4efb-bc83-fa153621cfe2",
-    "version": [1, 0, 0],
+    "version": [1, 0, 1],
     "min_engine_version": [1, 21, 120]
   },
   "modules": [
@@ -12,7 +12,7 @@
       "description": "Kyonshi's Waypoints RP",
       "type": "resources",
       "uuid": "3de3dce3-55cc-4ea6-b605-b5339f931225",
-      "version": [1, 0, 0]
+      "version": [1, 0, 1]
     }
   ],
   "capabilities": [
