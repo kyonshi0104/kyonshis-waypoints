@@ -46,7 +46,33 @@
       },
       "minecraft:destructible_by_explosion":false,
       "minecraft:destructible_by_mining": {
-        "seconds_to_destroy": 1.5
+        "seconds_to_destroy": 7.5,
+        "item_specific_speeds": [
+          {
+            "item": { "tags": "q.all_tags('minecraft:is_pickaxe', 'minecraft:golden_tier')" },
+            "destroy_speed": 1.0
+          },
+          {
+            "item": { "tags": "q.all_tags('minecraft:is_pickaxe', 'minecraft:netherite_tier')" },
+            "destroy_speed": 1.2
+          },
+          {
+            "item": { "tags": "q.all_tags('minecraft:is_pickaxe', 'minecraft:diamond_tier')" },
+            "destroy_speed": 1.5
+          },
+          {
+            "item": { "tags": "q.all_tags('minecraft:is_pickaxe', 'minecraft:iron_tier')" },
+            "destroy_speed": 2.2
+          },
+          {
+            "item": { "tags": "q.all_tags('minecraft:is_pickaxe', 'minecraft:stone_tier')" },
+            "destroy_speed": 3.2
+          },
+          {
+            "item": { "tags": "q.any_tag('minecraft:is_pickaxe')" },
+            "destroy_speed": 4.5
+          }
+        ]
       }
     },
     "permutations": [
